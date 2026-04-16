@@ -1,0 +1,16 @@
+langchain-core
+langchain-text-splitters
+langchain-community
+langchain_chroma
+ipykernel
+python-dotenv
+chromadb
+faiss-cpu
+pandas
+bs4
+pypdf
+langchain
+streamlit
+langchain-groq
+sentence_transformers
+langchain_huggingface

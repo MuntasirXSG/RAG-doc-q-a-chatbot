@@ -1,0 +1,20 @@
+only this version works 
+
+Name: langchain
+Version: 0.3.27
+
+Name: langchain-groq
+Version: 0.3.8
+
+
+##llama2 must be installed for embedding but it requires more memory so for cloud embedding Huggingface was used  embedding = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")
+
+
+
+
+##ChatGroq(groq_api_key=groq_api_key, model_name="openai/gpt-oss-20b")   this open ai model was used 
+ 
+
+## the varibale name context may not be changed
+
+# for search enginer !pip install ddgs
